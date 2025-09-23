@@ -1,32 +1,32 @@
 <?php
 
-use App\Http\Controllers\HomeController;
-use App\Http\Controllers\JobController;
+use App\Http\Controllers\FrontendDependencies\HomeController;
+use App\Http\Controllers\FrontendDependencies\JobController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\Auth\RegisterController;
 use App\Http\Controllers\AuthController;
-use App\Http\Controllers\DashboardController;
-use App\Http\Controllers\Web\JobPageController;
-use App\Http\Controllers\ProfilePageController;
-use App\Http\Controllers\JobCreationController;
-use App\Http\Controllers\Web\JobViewController;
+use App\Http\Controllers\FrontendDependencies\DashboardController;
+use App\Http\Controllers\FrontendDependencies\Web\JobPageController;
+use App\Http\Controllers\FrontendDependencies\ProfilePageController;
+use App\Http\Controllers\FrontendDependencies\JobCreationController;
+use App\Http\Controllers\FrontendDependencies\Web\JobViewController;
 
-use App\Http\Controllers\OrganizationCourseController;
-use App\Http\Controllers\Web\JobActionController;
-use App\Http\Controllers\JobCartController;
-use App\Http\Controllers\Applications\AppliedJobsController;
-use App\Http\Controllers\MindController;
-use App\Http\Controllers\Applications\AppliedCandidatesController;
-use App\Http\Controllers\Profile\ApplicantResumeController;
-use App\Http\Controllers\Profile\ApplicantCoverLetterController;
-use App\Http\Controllers\Applications\CandidatePdfsController;
-use App\Http\Controllers\CurrentJobs\ApplicantCurrentJobsController;    
-use App\Http\Controllers\CurrentJobs\OrganizationCurrentJobsController;
-use App\Http\Controllers\WorkSubmission\WorkSubmitController;
-use App\Http\Controllers\WorkSubmission\WorkCheckController;
-use App\Http\Controllers\FinishedWorks\FinishedWorksController;
-use App\Http\Controllers\FinishedWorks\OrganizationFinishedWorksController;
+use App\Http\Controllers\FrontendDependencies\OrganizationCourseController;
+use App\Http\Controllers\FrontendDependencies\Web\JobActionController;
+use App\Http\Controllers\FrontendDependencies\JobCartController;
+use App\Http\Controllers\FrontendDependencies\Applications\AppliedJobsController;
+use App\Http\Controllers\FrontendDependencies\MindController;
+use App\Http\Controllers\FrontendDependencies\Applications\AppliedCandidatesController;
+use App\Http\Controllers\FrontendDependencies\Profile\ApplicantResumeController;
+use App\Http\Controllers\FrontendDependencies\Profile\ApplicantCoverLetterController;
+use App\Http\Controllers\FrontendDependencies\Applications\CandidatePdfsController;
+use App\Http\Controllers\FrontendDependencies\CurrentJobs\ApplicantCurrentJobsController;    
+use App\Http\Controllers\FrontendDependencies\CurrentJobs\OrganizationCurrentJobsController;
+use App\Http\Controllers\FrontendDependencies\WorkSubmission\WorkSubmitController;
+use App\Http\Controllers\FrontendDependencies\WorkSubmission\WorkCheckController;
+use App\Http\Controllers\FrontendDependencies\FinishedWorks\FinishedWorksController;
+use App\Http\Controllers\FrontendDependencies\FinishedWorks\OrganizationFinishedWorksController;
 
 
 /*
